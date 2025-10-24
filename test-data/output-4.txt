@@ -1,0 +1,2 @@
+SUCCESS     # hiba lepett fel ezert nem lotte ki es nem valtot at
+FAIL

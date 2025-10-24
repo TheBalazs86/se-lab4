@@ -1,0 +1,3 @@
+# ALL modban kilovi mind a 2 raketat egyszerre
+GT4500,10,0,10,0
+TORPEDO,ALL

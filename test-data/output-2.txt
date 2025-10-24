@@ -1,0 +1,3 @@
+SUCCESS     #sikeresen kilotte a primaryt
+SUCCESS     #sikeresen kilotte a secondaryt
+SUCCESS

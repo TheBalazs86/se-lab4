@@ -1,0 +1,2 @@
+SUCCESS     # sikeresen lotte ki a primary raketat, mivel a masik ures volt
+SUCCESS

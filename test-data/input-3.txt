@@ -1,0 +1,4 @@
+# kovetkezo tar ures lenne ezert megint ezzel lo
+GT4500,10,0,0,0
+TORPEDO,SINGLE      #eloszor lo a primaryvel
+TORPEDO,SINGLE      #aztan a secondaryvel lone, de ures ezert megint a primaryvel

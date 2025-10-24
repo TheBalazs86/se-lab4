@@ -1,0 +1,2 @@
+SUCCESS     # sikeresen kilotte mind a 2 raketat egyszerre
+SUCCESS
