@@ -1,0 +1,4 @@
+# SINGLE modban kilovi a secondary raketat is
+GT4500,10,0,10,0
+TORPEDO,SINGLE      #eloszor primaryt lovi ki
+TORPEDO,SINGLE      #utana a secondaryt

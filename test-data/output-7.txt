@@ -1,0 +1,2 @@
+SUCCESS    # mivel mind a 2 tar ures volt ezert sikertelen
+FAIL

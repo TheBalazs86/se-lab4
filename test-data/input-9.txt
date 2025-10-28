@@ -1,0 +1,3 @@
+# SINGLE, primary lőne de hiba lép fel, kilép
+GT4500,10,1,0,0
+TORPEDO,SINGLE

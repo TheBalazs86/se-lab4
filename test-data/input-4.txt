@@ -1,0 +1,3 @@
+# nem tud loni az egyikbol, nem valt at a masikra, hanem sikertelennek konyveli eloszor
+GT4500,1,1,1,0
+TORPEDO,SINGLE
